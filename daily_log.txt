@@ -1,0 +1,4 @@
+- Morning: Started with coffee, answered 15 emails about the project.
+- 10 AM: Meeting with Sarah. We decided to delay the launch to Friday.
+- Afternoon: Researched Python libraries for automation. Found 'schedule' and 'openai'.
+- Reminder: Need to buy milk and call the bank tomorrow.
